@@ -1,5 +1,5 @@
 # 📷 Snapshot Cam v2.0
-> A minimal, self-contained wildlife / trail / timelapse camera built on the **AI-Thinker ESP32-CAM**. Press a button, take a photo, browse and edit it from your phone — no cloud, no app, no internet required.
+> A minimal, self-contained camera built on the **AI-Thinker ESP32-CAM**. Press a button, take a photo, browse and edit it from your phone — no cloud, no app, no internet required.
 
 ---
 
